@@ -27,7 +27,6 @@ Our primary research interests include (but are not limited to):
 ### Principal Investigator
 
 * **Qi Wang (王祺)**, Master's Supervisor
-    * **Email:** qiwang@dlmu.edu.cn
     * **[Faculty Profile](https://ist.dlmu.edu.cn/info/1287/6048.htm)**
 
 ---
